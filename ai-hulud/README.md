@@ -1,6 +1,6 @@
 # NIGHT WATCH · AI Hulud — The Worm Targeting AI Coding Agents
 
-[AI Risk Praxis](https://kriskimmerle.substack.com) · 6:27 · December 2026 · [All episodes](../)
+[AI Risk Praxis](https://kriskimmerle.substack.com) · 6:27 · December 2026 · [Sources for the five Shorts](shorts.md) · [All episodes](../)
 
 Two engineers open a proposed payroll fix. They expect to find out why a zero keeps disappearing from an account number. Before either of them types a question, a program starts searching the laptop for passwords.
 
