@@ -68,7 +68,11 @@ The chart at 04:14 shows a narrower result. On Anthropic’s version of the Epoc
 
 **07:29–07:44** · We propose an audit and show it with invented scoring rules. On one fixed input, the same wrong answer moves from −1 to +0.5. It now beats an abstention worth zero. [Run both rules against the same answers](methods.md#reward-replay). Keeping the agreed rule and a fixed evaluation set makes that difference straightforward to check.
 
-**07:45–08:05** · The monitor replays the [closing promise from the first film](https://www.youtube.com/watch?v=c0zvM7qzXZo). The last observation about oversight is the narrator’s interpretation.
+**07:45–07:50** · We recommend requiring a researcher’s approval before an agent changes the training data or scoring rule. The approval screen illustrates that proposal. The scoring example uses [our test data](methods.md#reward-replay).
+
+**07:51–07:57** · The monitor briefly replays [the first episode](https://www.youtube.com/watch?v=c0zvM7qzXZo), then compares November 2026 with April 2027. The dates come from the [forecasters’ reconstruction](https://blog.aifutures.org/p/q35-timelines-update-looks-like-the) and [the calculation shown here](methods.md#five-months). This estimate concerns one measure at Anthropic.
+
+**07:58–08:05** · Our conclusion follows from the difference between [the amount of work agents did](methods.md#agent-work) and [the rate of research progress](methods.md#five-months). The reports we reviewed do not establish a hundredfold increase in that rate relative to the forecast.
 
 ## Data and artwork
 
