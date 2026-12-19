@@ -1,6 +1,6 @@
 # The five Shorts
 
-[Full episode notes](README.md) · [Calculations and data](methods.md) · [Frame references](data/shorts-edits.csv)
+[Watch the episode](https://www.youtube.com/watch?v=_xpXQfV_lug) · [Full episode notes](README.md) · [Calculations and data](methods.md) · [Frame references](data/shorts-edits.csv)
 
 Each time below refers to its own Short. The edit table gives the corresponding source frames at 60 frames per second. Stops are exclusive.
 

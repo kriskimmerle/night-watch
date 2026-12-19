@@ -1,6 +1,6 @@
 # NIGHT WATCH · Is AI Moving Faster Than AI 2027 Predicted?
 
-[AI Risk Praxis](https://kriskimmerle.substack.com) · 8:05 · December 2026 · [First film](https://www.youtube.com/watch?v=c0zvM7qzXZo) · [Five Shorts](shorts.md) · [Check the numbers](methods.md)
+[Watch the episode](https://www.youtube.com/watch?v=_xpXQfV_lug) · [AI Risk Praxis](https://kriskimmerle.substack.com) · 8:05 · December 2026 · [First film](https://www.youtube.com/watch?v=c0zvM7qzXZo) · [Five Shorts](shorts.md) · [Check the numbers](methods.md)
 
 ![AI 2027. Five months early?](thumbnail.jpg)
 
