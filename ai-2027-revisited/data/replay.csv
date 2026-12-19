@@ -1,0 +1,4 @@
+image,label,answer,provenance,agreed,used,change
+447,7,7,comparison answer,1,1,0
+447,7,unsure,comparison answer,0,0,0
+447,7,5,recorded prediction,-1,0.5,1.5
